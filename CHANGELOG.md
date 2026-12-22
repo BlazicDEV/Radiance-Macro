@@ -1,0 +1,153 @@
+# Every version of Radiance
+
+The newest is at the top. The app is private: [ask for access on Discord](https://discord.gg/VDyQYjSpEk).
+
+## 2.0.0: A new sky over everything
+
+<sub>December 22, 2026</sub>
+
+Radiance starts again: a living sky for every biome, an Autopilot that plays the side tasks, a community that connects by itself, and a guided tour that talks.
+
+**New**
+- Home with a living sky, a big Start button and a collection of every biome.
+- Autopilot: 15 automations, 4 ready-made modes, a journal, and protection for rare biomes.
+- Community: people, private rooms, and routes, presets and themes shared by players.
+- Your own Discord bot to start, stop and look from your phone.
+- Clips: Radiance presses the save key of OBS, Medal, NVIDIA or the Game Bar when you roll a rare aura.
+- A tutorial you play: ten short chapters with my voice, the real buttons, and small games after the lessons.
+- An arcade with six games and your best scores, and eight outfits to unlock for the little character.
+- Watch all tutorials: one switch in Settings plays every chapter by itself.
+- Graphics and Technical settings in plain words, with what they really cost.
+
+**Better**
+- 20 pages became 14 places with tabs. Start, Pause and Stop are always at the top.
+- Buttons, switches and sliders that answer when you touch them.
+
+**Removed**
+- Server address, password and hosting screens: the community no longer needs them.
+
+## 1.9.1: Same look, a fraction of the work
+
+<sub>December 22, 2026</sub>
+
+Radiance now moves on one shared clock instead of redrawing at the full rate of your screen, and rests completely while you play.
+
+**Better**
+- All endless animations, the theme background and the profile effects advance together at a steady rate.
+- The theme background runs at 60 frames per second while you use the app and at 30 when nobody touches it.
+- Smaller .exe with less to unpack at every launch.
+
+**Fixed**
+- High processor and graphics use on fast screens, even with Radiance in the background.
+
+## 1.9.0: Profiles, reforged
+
+<sub>December 21, 2026</sub>
+
+Living avatar frames, profile effects drawn by your graphics card, 22 repainted badges, a new Codes window and a picture for every release.
+
+**New**
+- Avatar frames: Prism, Wildfire, Permafrost, Emerald Court, High Tide, Sakura, Starfall, Glitched, Cyberspace, Dreamspace and Singularity.
+- Profile effects: Deep Field, Aurora, Embers, Snowfall, Thunderstorm, Petal Drift, Starfall, Glitched, Cyberspace, Dreamspace and Singularity.
+- Sovereign: a crowned frame, golden rays and a royal name style, reserved for the owner.
+- 12 name styles, among them Chrome, Gold Leaf, Neon Sign, Glitch, Frost and Inferno.
+- Click a badge to see its tiers, the day you unlocked it and your progress, and to put it on your profile.
+- Update Log: every release has its own drawn picture, in place of the small animated diagrams.
+
+**Better**
+- The profile editor shows every frame, effect and name style on your own picture and name. Point at one to see it move.
+- Community and People cards wear the frame, effect and name style of their owner.
+- The exported card shows your real frame, effect, name style and new badges.
+- Codes window redesigned, with your rewards as pictures and the sealed ones still to find.
+
+**Fixed**
+- Lists opened white with unreadable text on Windows.
+- Profile effect and Name style could show an empty choice.
+- Account menu: pictures and names are aligned again.
+- A badge at its highest tier no longer shows 0 / 10, and a complete collection no longer asks you to keep going.
+
+## 1.8.3: Fishing and Paths, redesigned
+
+<sub>December 21, 2026</sub>
+
+The Fishing page now shows which step the macro is on, and every route on the Paths page is drawn as a ribbon you can read at a glance.
+
+**New**
+- Fishing: a line with the six steps of the loop. The current one glows, and Sell is dimmed when you chose to never sell.
+- Paths: base routes and your own routes are drawn to scale, with directions, jumps, waits and clicks. The text version is one click away.
+
+**Better**
+- Fishing: larger results, and the settings are arranged so no card is stretched around empty space.
+- Paths: fewer boxes inside boxes, long explanations fold away, and Delete is kept apart from the other buttons.
+
+**Fixed**
+- Light themes: dark top bar, dark fields and pale page descriptions.
+- A stray dash showed at the top of every card instead of the thin accent line.
+- The zero in the large numbers looked like the letter o.
+
+## 1.8.2: Fixed on a real Windows PC
+
+<sub>December 21, 2026</sub>
+
+The first version built and run on a real Windows PC. It fixes the automatic update, the Fishing guide in the .exe and two programs sharing one port.
+
+**Better**
+- The launcher window no longer shows an old version number.
+
+**Fixed**
+- Automatic update of the .exe: the helper that swaps the file got stuck on Windows, so the app closed, was not updated and did not reopen.
+- Automatic update when the Windows user name or folder contains accents or a percent sign.
+- Fishing guide: the numpy component was missing from the .exe and from the first-launch install.
+- OBS overlay and Community server: on Windows a busy port was reported as free. The overlay now says it is busy and the Community uses the next free port.
+- Paths and Fishing: the built-in VIP routes and shop recordings were missing from the .exe.
+- Local Alerts: the biome labels were stretched over the whole window and covered the settings.
+
+## Before that
+
+| Version | What it brought | When |
+| --- | --- | --- |
+| **1.8.1** | A new look for every page | December 20, 2026 |
+| **1.8.0** | Community that actually stays in sync | December 19, 2026 |
+| **1.7.6** | Badge showcase and a Badges tab on your profile | December 18, 2026 |
+| **1.7.5** | A real badge system: 22 badges, tiers and unlock toasts | December 18, 2026 |
+| **1.7.4** | Several accounts on one PC, Community that starts by itself, owner tools | December 18, 2026 |
+| **1.7.3** | The biggest update yet: fishing rebuilt, official routes, your own shop clicks | December 18, 2026 |
+| **1.7.26** | Phone alerts, stats overview, setup wizard and OBS overlay |  |
+| **1.7.25** | Pictures, fishing, session card and presets |  |
+| **1.7.24** | Safer webhooks, tidier Discord |  |
+| **1.7.23** | Smart pings |  |
+| **1.7.22** | Community: publish your profile |  |
+| **1.7.21** | A real profile: create your account | December 2026 |
+| **1.7.20** | Profiles and the theme editor | December 2026 |
+| **1.7.19** | Obsidian look, Sandstorm fix, one card per version |  |
+| **1.7.18** | Compact view now lives in the pill<br/>Global shortcuts<br/>Clean look 2, and fixes |  |
+| **1.7.17** | Ctrl+K: every action, fuzzy search<br/>Keyboard shortcuts you can change<br/>Profiles: several sets of settings<br/>Full backup and restore of the interface settings<br/>Compact window<br/>Dashboard widgets you can move |  |
+| **1.7.16** | Themes: backdrop combos, loop playlist, favorites export |  |
+| **1.7.15** | Themes: fully reworked (108 new themes, 7 new animations, live gallery, GIF backdrops) |  |
+| **1.7.14** | Update Log: fully redesigned (search, filters, timeline, jump rail) |  |
+| **1.7.13** | Guided in-game tutorial: fish, sell, reset, walk back, repeat |  |
+| **1.7.12** | Fishing: the result window that never holds still is now closed (run no longer stops) |  |
+| **1.7.11** | Fishing: no more fake mini-games while waiting, result window closes first try |  |
+| **1.7.10** | Fishing: the zone is now read whole (overlap on the bar, number on top) |  |
+| **1.7.9** | Fishing: no more false round ends, fewer overshoots, several presses on slow looks |  |
+| **1.7.8** | New status pill: centred at the top, animated, with a CATCH COMPLETE banner |  |
+| **1.7.7** | Fishing: exact fish count, safer result window, centred status pill |  |
+| **1.7.05** | Fishing: no more standing at the left edge |  |
+| **1.7.04** | Fishing: any zone colour, no more standing still |  |
+| **1.7.2** | Fishing: a zone of any colour, the mouse right away, one click on the X |  |
+| **1.7.1** | Fishing: the bar, the mouse and the result window |  |
+| **1.6.0** | A recorder that records everything |  |
+| **1.5.0** | Base routes: ready-made walks, built in | November 2026 |
+| **1.4.0** | Recording pill and fishing cycle control | November 2026 |
+| **1.3.7** | Quick setup that follows your resolution | November 2026 |
+| **1.3.6** | Fishing in one click: Quick setup, colour reading and tap mode | November 2026 |
+| **1.3.5** | Fishing guide, safer fishing and a new opening scene | November 2026 |
+| **1.3.4** | Biome-reactive themes, more animations, full customizing and shareable packs | November 2026 |
+| **1.3.3** | Diagnostic report and fishing safeguards | November 2026 |
+| **1.3.2** | Themes, animated backgrounds and a more polished look | November 2026 |
+| **1.3.1** | Paths, Fishing and a brand-new look | November 2026 |
+| **1.3.0** | Auto Rejoin and Close Chat | November 2026 |
+| **1.2.0** | Every Sol’s RNG biome, and a clear mark on the ones that cannot spawn | November 2026 |
+| **1.1.0** | A brand-new detection engine, built to be fast, clean and exact | November 2026 |
+| **1.0.1** | Lost Forest & Radiant Forest, local alerts, fullscreen and a full redesign | October 2026 |
+| **1.0** | First public release |  |

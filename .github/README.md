@@ -4,11 +4,13 @@
 
 <br/><br/>
 
-<a href="https://discord.gg/VDyQYjSpEk"><img src="images/btn-discord.png" height="66" alt="Join the Discord"/></a>&nbsp;&nbsp;<a href="https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.0.0"><img src="images/btn-news.png" height="66" alt="What is new in 2.0"/></a>
+<a href="https://discord.gg/VDyQYjSpEk"><img src="images/btn-discord.png" height="66" alt="Join the Discord"/></a>&nbsp;&nbsp;<a href="https://github.com/BlazicDEV/Radiance-Macro/releases/latest"><img src="images/btn-news.png" height="66" alt="What is new in 2.0"/></a>
 
-**For Windows 10 and 11. Radiance is private: ask for access on Discord.**
+<a href="https://github.com/BlazicDEV/Radiance-Macro/releases/latest"><img src="https://img.shields.io/github/v/release/BlazicDEV/Radiance-Macro?style=for-the-badge&label=version&color=ff9f6b&labelColor=17142a" alt="The newest version"/></a>&nbsp;<a href="https://github.com/BlazicDEV/Radiance-Macro/releases/latest"><img src="https://img.shields.io/github/release-date/BlazicDEV/Radiance-Macro?style=for-the-badge&label=released&color=7ab8ff&labelColor=17142a" alt="When it was released"/></a>&nbsp;<img src="https://img.shields.io/badge/windows-10_and_11-be96ff?style=for-the-badge&labelColor=17142a" alt="For Windows 10 and 11"/>
 
-[Get access](#access) &nbsp; [Biomes](#biomes) &nbsp; [Autopilot](#autopilot) &nbsp; [Fishing](#fishing) &nbsp; [Discord alerts](#alerts) &nbsp; [Community](#community) &nbsp; [Questions](#questions)
+**Radiance is private: ask for access on Discord.**
+
+[Get access](#access) &nbsp; [Biomes](#biomes) &nbsp; [Autopilot](#autopilot) &nbsp; [Fishing](#fishing) &nbsp; [Discord alerts](#alerts) &nbsp; [Community](#community) &nbsp; [Tutorial](#tutorial) &nbsp; [Versions](#versions) &nbsp; [Questions](#questions)
 
 </div>
 
@@ -31,7 +33,7 @@ Radiance runs beside [Sol's RNG](https://www.roblox.com/games/15532962292/Sols-R
 
 1. **Join [Blazic's RNG Hub](https://discord.gg/VDyQYjSpEk)**, the main server.
 2. **Ask for access to Radiance.** Access is given there, person by person.
-3. **Open the app and follow the tour.** It talks, points at the real buttons, and takes a few minutes.
+3. **Open the app and play the [tutorial](#tutorial).** You can stop after the first chapter and start fishing.
 
 Want to see how it is made? The second server is only about the development of the macro.
 
@@ -120,6 +122,36 @@ Your luck by day, by hour and by biome.
 
 <br/><br/>
 
+<a id="tutorial"></a>
+<img src="images/section-tutorial.webp" width="100%" alt="A tutorial you play"/>
+
+I talk, a light follows the real buttons, and then it is your turn. Ten short chapters, on a map you can walk in any order.
+
+<img src="images/tutorial.webp" width="100%" alt="The map of chapters, a chapter title, a lesson pointing at Start, a night with biome pings, the jumping game, Catch Mari, and the outfits"/>
+
+- **You learn by doing.** Stop a mouse gone mad with F8, put a webhook in the right place, sleep through a night with the pings you chose.
+- **Stars for each chapter**, and a final exam: eight questions, eight seconds each.
+- **An arcade with six games** that keeps your best scores, and **eight outfits** to unlock.
+- **No time?** Turn on **Watch all tutorials** and it plays by itself. Every step can be skipped, and I will have something to say about it.
+
+<img src="images/arcade.webp" width="100%" alt="The arcade with its six games and best scores, in front of the outfits for the little character"/>
+
+<br/><br/>
+
+<a id="versions"></a>
+<img src="images/section-versions.webp" width="100%" alt="Versions"/>
+
+| Version | What it brought |
+| --- | --- |
+| **[2.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/latest)** | **A new sky over everything.** Autopilot, moving biomes, your own Discord bot, a tutorial you play |
+| **1.9.1** | Same look, a fraction of the work for your PC |
+| **1.9.0** | Living frames, profile effects and 22 repainted badges |
+| **1.8.3** | Fishing and Paths, redesigned |
+
+[See all 50 versions since 1.0](../CHANGELOG.md)
+
+<br/><br/>
+
 <a id="questions"></a>
 <img src="images/section-faq.webp" width="100%" alt="Questions"/>
 
@@ -137,7 +169,7 @@ Join [Blazic's RNG Hub](https://discord.gg/VDyQYjSpEk) and ask for access. There
 
 <br/>
 
-The file is not signed, and Windows shows this screen for apps it has not seen often. If your file came from the Discord server, choose **More info**, then **Run anyway**. You can check it first: the SHA-256 of the real file is on the [2.0.0 page](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.0.0).
+The file is not signed, and Windows shows this screen for apps it has not seen often. If your file came from the Discord server, choose **More info**, then **Run anyway**. You can check it first: the SHA-256 of the real file is on the [release page](https://github.com/BlazicDEV/Radiance-Macro/releases/latest).
 
 ```powershell
 Get-FileHash .\Radiance-Macro-2.0.0.exe
@@ -181,7 +213,7 @@ Biome alerts work quietly in the background. Fishing and Autopilot need Roblox i
 
 <br/>
 
-They are announced on the Discord servers. Your settings stay on your PC when you change version.
+They are announced on the Discord servers and on the [releases page](https://github.com/BlazicDEV/Radiance-Macro/releases). Your settings stay on your PC when you change version.
 
 </details>
 
