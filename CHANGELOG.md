@@ -14,7 +14,7 @@ Radiance starts again: a living sky for every biome, an Autopilot that plays the
 - Community: people, private rooms, and routes, presets and themes shared by players.
 - Your own Discord bot to start, stop and look from your phone.
 - Clips: Radiance presses the save key of OBS, Medal, NVIDIA or the Game Bar when you roll a rare aura.
-- A tutorial you play: ten short chapters with my voice, the real buttons, and small games after the lessons.
+- A tutorial that is a call: open Radiance for the first time and I ring you, before anything else. Ten short chapters with my voice and the real buttons, and you pick what we talk about.
 - An arcade with six games and your best scores, and eight outfits to unlock for the little character.
 - Watch all tutorials: one switch in Settings plays every chapter by itself.
 - Graphics and Technical settings in plain words, with what they really cost.

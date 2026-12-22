@@ -33,7 +33,7 @@ Radiance runs beside [Sol's RNG](https://www.roblox.com/games/15532962292/Sols-R
 
 1. **Join [Blazic's RNG Hub](https://discord.gg/VDyQYjSpEk)**, the main server.
 2. **Ask for access to Radiance.** Access is given there, person by person.
-3. **Open the app and play the [tutorial](#tutorial).** You can stop after the first chapter and start fishing.
+3. **Open the app and answer. I call you: that is the [tutorial](#tutorial).** You can stop after the first chapter and start fishing.
 
 Want to see how it is made? The second server is only about the development of the macro.
 
@@ -125,10 +125,11 @@ Your luck by day, by hour and by biome.
 <a id="tutorial"></a>
 <img src="images/section-tutorial.webp" width="100%" alt="A tutorial you play"/>
 
-I talk, a light follows the real buttons, and then it is your turn. Ten short chapters, on a map you can walk in any order.
+The first time you open Radiance, it rings. Answer, and we are on a call: I talk, my window flies next to the real button, and then it is your turn. Ten short chapters, and you pick the ones you want.
 
-<img src="images/tutorial.webp" width="100%" alt="The map of chapters, a chapter title, a lesson pointing at Start, a night with biome pings, the jumping game, Catch Mari, and the outfits"/>
+<img src="images/tutorial.webp" width="100%" alt="Blazic calling, the start of the call, a lesson pointing at Start, a night with biome pings, the list of chapters to pick, the jumping game, Catch Mari, and the outfits"/>
 
+- **It is a real call.** Put me on hold, ask me to say it again, or hang up. I call back next time, where we stopped.
 - **You learn by doing.** Stop a mouse gone mad with F8, put a webhook in the right place, sleep through a night with the pings you chose.
 - **Stars for each chapter**, and a final exam: eight questions, eight seconds each.
 - **An arcade with six games** that keeps your best scores, and **eight outfits** to unlock.
