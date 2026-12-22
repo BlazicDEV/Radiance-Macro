@@ -144,11 +144,11 @@ I talk, a light follows the real buttons, and then it is your turn. Ten short ch
 | Version | What it brought |
 | --- | --- |
 | **[2.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/latest)** | **A new sky over everything.** Autopilot, moving biomes, your own Discord bot, a tutorial you play |
-| **1.9.1** | Same look, a fraction of the work for your PC |
-| **1.9.0** | Living frames, profile effects and 22 repainted badges |
-| **1.8.3** | Fishing and Paths, redesigned |
+| **[1.9.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.9.1)** | Same look, a fraction of the work for your PC |
+| **[1.9.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.9.0)** | Living frames, profile effects and 22 repainted badges |
+| **[1.8.3](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.8.3)** | Fishing and Paths, redesigned |
 
-[See all 50 versions since 1.0](../CHANGELOG.md)
+[See all 50 versions since 1.0](https://github.com/BlazicDEV/Radiance-Macro/releases), or read them on [one page](../CHANGELOG.md).
 
 <br/><br/>
 

@@ -2,7 +2,7 @@
 
 The newest is at the top. The app is private: [ask for access on Discord](https://discord.gg/VDyQYjSpEk).
 
-## 2.0.0: A new sky over everything
+## [2.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.0.0): A new sky over everything
 
 <sub>December 22, 2026</sub>
 
@@ -26,7 +26,7 @@ Radiance starts again: a living sky for every biome, an Autopilot that plays the
 **Removed**
 - Server address, password and hosting screens: the community no longer needs them.
 
-## 1.9.1: Same look, a fraction of the work
+## [1.9.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.9.1): Same look, a fraction of the work
 
 <sub>December 22, 2026</sub>
 
@@ -40,7 +40,7 @@ Radiance now moves on one shared clock instead of redrawing at the full rate of 
 **Fixed**
 - High processor and graphics use on fast screens, even with Radiance in the background.
 
-## 1.9.0: Profiles, reforged
+## [1.9.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.9.0): Profiles, reforged
 
 <sub>December 21, 2026</sub>
 
@@ -66,7 +66,7 @@ Living avatar frames, profile effects drawn by your graphics card, 22 repainted 
 - Account menu: pictures and names are aligned again.
 - A badge at its highest tier no longer shows 0 / 10, and a complete collection no longer asks you to keep going.
 
-## 1.8.3: Fishing and Paths, redesigned
+## [1.8.3](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.8.3): Fishing and Paths, redesigned
 
 <sub>December 21, 2026</sub>
 
@@ -85,7 +85,7 @@ The Fishing page now shows which step the macro is on, and every route on the Pa
 - A stray dash showed at the top of every card instead of the thin accent line.
 - The zero in the large numbers looked like the letter o.
 
-## 1.8.2: Fixed on a real Windows PC
+## [1.8.2](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.8.2): Fixed on a real Windows PC
 
 <sub>December 21, 2026</sub>
 
@@ -106,48 +106,48 @@ The first version built and run on a real Windows PC. It fixes the automatic upd
 
 | Version | What it brought | When |
 | --- | --- | --- |
-| **1.8.1** | A new look for every page | December 20, 2026 |
-| **1.8.0** | Community that actually stays in sync | December 19, 2026 |
-| **1.7.6** | Badge showcase and a Badges tab on your profile | December 18, 2026 |
-| **1.7.5** | A real badge system: 22 badges, tiers and unlock toasts | December 18, 2026 |
-| **1.7.4** | Several accounts on one PC, Community that starts by itself, owner tools | December 18, 2026 |
-| **1.7.3** | The biggest update yet: fishing rebuilt, official routes, your own shop clicks | December 18, 2026 |
-| **1.7.26** | Phone alerts, stats overview, setup wizard and OBS overlay |  |
-| **1.7.25** | Pictures, fishing, session card and presets |  |
-| **1.7.24** | Safer webhooks, tidier Discord |  |
-| **1.7.23** | Smart pings |  |
-| **1.7.22** | Community: publish your profile |  |
-| **1.7.21** | A real profile: create your account | December 2026 |
-| **1.7.20** | Profiles and the theme editor | December 2026 |
-| **1.7.19** | Obsidian look, Sandstorm fix, one card per version |  |
-| **1.7.18** | Compact view now lives in the pill<br/>Global shortcuts<br/>Clean look 2, and fixes |  |
-| **1.7.17** | Ctrl+K: every action, fuzzy search<br/>Keyboard shortcuts you can change<br/>Profiles: several sets of settings<br/>Full backup and restore of the interface settings<br/>Compact window<br/>Dashboard widgets you can move |  |
-| **1.7.16** | Themes: backdrop combos, loop playlist, favorites export |  |
-| **1.7.15** | Themes: fully reworked (108 new themes, 7 new animations, live gallery, GIF backdrops) |  |
-| **1.7.14** | Update Log: fully redesigned (search, filters, timeline, jump rail) |  |
-| **1.7.13** | Guided in-game tutorial: fish, sell, reset, walk back, repeat |  |
-| **1.7.12** | Fishing: the result window that never holds still is now closed (run no longer stops) |  |
-| **1.7.11** | Fishing: no more fake mini-games while waiting, result window closes first try |  |
-| **1.7.10** | Fishing: the zone is now read whole (overlap on the bar, number on top) |  |
-| **1.7.9** | Fishing: no more false round ends, fewer overshoots, several presses on slow looks |  |
-| **1.7.8** | New status pill: centred at the top, animated, with a CATCH COMPLETE banner |  |
-| **1.7.7** | Fishing: exact fish count, safer result window, centred status pill |  |
-| **1.7.05** | Fishing: no more standing at the left edge |  |
-| **1.7.04** | Fishing: any zone colour, no more standing still |  |
-| **1.7.2** | Fishing: a zone of any colour, the mouse right away, one click on the X |  |
-| **1.7.1** | Fishing: the bar, the mouse and the result window |  |
-| **1.6.0** | A recorder that records everything |  |
-| **1.5.0** | Base routes: ready-made walks, built in | November 2026 |
-| **1.4.0** | Recording pill and fishing cycle control | November 2026 |
-| **1.3.7** | Quick setup that follows your resolution | November 2026 |
-| **1.3.6** | Fishing in one click: Quick setup, colour reading and tap mode | November 2026 |
-| **1.3.5** | Fishing guide, safer fishing and a new opening scene | November 2026 |
-| **1.3.4** | Biome-reactive themes, more animations, full customizing and shareable packs | November 2026 |
-| **1.3.3** | Diagnostic report and fishing safeguards | November 2026 |
-| **1.3.2** | Themes, animated backgrounds and a more polished look | November 2026 |
-| **1.3.1** | Paths, Fishing and a brand-new look | November 2026 |
-| **1.3.0** | Auto Rejoin and Close Chat | November 2026 |
-| **1.2.0** | Every Sol’s RNG biome, and a clear mark on the ones that cannot spawn | November 2026 |
-| **1.1.0** | A brand-new detection engine, built to be fast, clean and exact | November 2026 |
-| **1.0.1** | Lost Forest & Radiant Forest, local alerts, fullscreen and a full redesign | October 2026 |
-| **1.0** | First public release |  |
+| **[1.8.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.8.1)** | A new look for every page | December 20, 2026 |
+| **[1.8.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.8.0)** | Community that actually stays in sync | December 19, 2026 |
+| **[1.7.6](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.6)** | Badge showcase and a Badges tab on your profile | December 18, 2026 |
+| **[1.7.5](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.5)** | A real badge system: 22 badges, tiers and unlock toasts | December 18, 2026 |
+| **[1.7.4](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.4)** | Several accounts on one PC, Community that starts by itself, owner tools | December 18, 2026 |
+| **[1.7.3](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.3)** | The biggest update yet: fishing rebuilt, official routes, your own shop clicks | December 18, 2026 |
+| **[1.7.26](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.26)** | Phone alerts, stats overview, setup wizard and OBS overlay |  |
+| **[1.7.25](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.25)** | Pictures, fishing, session card and presets |  |
+| **[1.7.24](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.24)** | Safer webhooks, tidier Discord |  |
+| **[1.7.23](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.23)** | Smart pings |  |
+| **[1.7.22](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.22)** | Community: publish your profile |  |
+| **[1.7.21](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.21)** | A real profile: create your account | December 2026 |
+| **[1.7.20](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.20)** | Profiles and the theme editor | December 2026 |
+| **[1.7.19](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.19)** | Obsidian look, Sandstorm fix, one card per version |  |
+| **[1.7.18](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.18)** | Compact view now lives in the pill<br/>Global shortcuts<br/>Clean look 2, and fixes |  |
+| **[1.7.17](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.17)** | Ctrl+K: every action, fuzzy search<br/>Keyboard shortcuts you can change<br/>Profiles: several sets of settings<br/>Full backup and restore of the interface settings<br/>Compact window<br/>Dashboard widgets you can move |  |
+| **[1.7.16](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.16)** | Themes: backdrop combos, loop playlist, favorites export |  |
+| **[1.7.15](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.15)** | Themes: fully reworked (108 new themes, 7 new animations, live gallery, GIF backdrops) |  |
+| **[1.7.14](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.14)** | Update Log: fully redesigned (search, filters, timeline, jump rail) |  |
+| **[1.7.13](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.13)** | Guided in-game tutorial: fish, sell, reset, walk back, repeat |  |
+| **[1.7.12](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.12)** | Fishing: the result window that never holds still is now closed (run no longer stops) |  |
+| **[1.7.11](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.11)** | Fishing: no more fake mini-games while waiting, result window closes first try |  |
+| **[1.7.10](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.10)** | Fishing: the zone is now read whole (overlap on the bar, number on top) |  |
+| **[1.7.9](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.9)** | Fishing: no more false round ends, fewer overshoots, several presses on slow looks |  |
+| **[1.7.8](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.8)** | New status pill: centred at the top, animated, with a CATCH COMPLETE banner |  |
+| **[1.7.7](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.7)** | Fishing: exact fish count, safer result window, centred status pill |  |
+| **[1.7.05](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.05)** | Fishing: no more standing at the left edge |  |
+| **[1.7.04](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.04)** | Fishing: any zone colour, no more standing still |  |
+| **[1.7.2](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.2)** | Fishing: a zone of any colour, the mouse right away, one click on the X |  |
+| **[1.7.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.7.1)** | Fishing: the bar, the mouse and the result window |  |
+| **[1.6.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.6.0)** | A recorder that records everything |  |
+| **[1.5.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.5.0)** | Base routes: ready-made walks, built in | November 2026 |
+| **[1.4.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.4.0)** | Recording pill and fishing cycle control | November 2026 |
+| **[1.3.7](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.3.7)** | Quick setup that follows your resolution | November 2026 |
+| **[1.3.6](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.3.6)** | Fishing in one click: Quick setup, colour reading and tap mode | November 2026 |
+| **[1.3.5](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.3.5)** | Fishing guide, safer fishing and a new opening scene | November 2026 |
+| **[1.3.4](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.3.4)** | Biome-reactive themes, more animations, full customizing and shareable packs | November 2026 |
+| **[1.3.3](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.3.3)** | Diagnostic report and fishing safeguards | November 2026 |
+| **[1.3.2](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.3.2)** | Themes, animated backgrounds and a more polished look | November 2026 |
+| **[1.3.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.3.1)** | Paths, Fishing and a brand-new look | November 2026 |
+| **[1.3.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.3.0)** | Auto Rejoin and Close Chat | November 2026 |
+| **[1.2.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.2.0)** | Every Sol’s RNG biome, and a clear mark on the ones that cannot spawn | November 2026 |
+| **[1.1.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.1.0)** | A brand-new detection engine, built to be fast, clean and exact | November 2026 |
+| **[1.0.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.0.1)** | Lost Forest & Radiant Forest, local alerts, fullscreen and a full redesign | October 2026 |
+| **[1.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.0)** | First public release |  |
