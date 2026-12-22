@@ -2,6 +2,30 @@
 
 The newest is at the top. The app is private: [ask for access on Discord](https://discord.gg/VDyQYjSpEk).
 
+## [2.1.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.1.1): Blazic is calling you
+
+<sub>December 22, 2026</sub>
+
+Go to sleep. If something rare begins, Blazic wakes you up. In the morning he tells you about your night, and shows you the film.
+
+**New**
+- Blazic calls you: when a rare biome begins, when something needs you, and in the morning. Full screen when you are away, a small card when you are here.
+- The film of your night: every biome, aura and catch, hour after hour. Save it as a video or a picture, or send it to Discord.
+- Friends: see who is here and in which biome. When one gets something rare, you join their server in one click if they allow it.
+- A feed of rare biomes, big auras and films of the night, with reactions.
+- Rooms that do something: everybody side by side, a goal for the week, and who did the most.
+- A living profile: your own sky, your character, your best aura, the film of your best night, and every biome you found.
+- Before you sleep: one button checks everything that can ruin a night, and tells you what to fix.
+- Private updates: one signed file, and Radiance installs it.
+
+**Better**
+- The Autopilot survives a bad night: stuck tasks are stopped, the screen is cleaned after a failure, and the game is started again when it stops answering.
+- Auto Rejoin never gives up for good. It waits for the internet, then tries again until you are back.
+- Radiance costs almost nothing while you play: nothing moves when its window is behind the game.
+
+**Fixed**
+- The same Discord message no longer comes back every few seconds when a rejoin is not possible.
+
 ## [2.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.0.0): A new sky over everything
 
 <sub>December 22, 2026</sub>
