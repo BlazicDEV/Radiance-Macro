@@ -2,6 +2,31 @@
 
 The newest is at the top. The app is private: [ask for access on Discord](https://discord.gg/VDyQYjSpEk).
 
+## [2.2.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.2.0): Everybody, under one sky
+
+<sub>December 22, 2026</sub>
+
+You see everyone who uses Radiance, the moment they are there. And your profile can look like nothing else.
+
+**New**
+- Everyone shows all the people who published a profile, here or not, with their own sky, frame and name. You can look around without a profile.
+- Last here: you see when somebody was around for the last time.
+- The profile studio: 37 frames, 35 effects, 28 ways to write your name, 36 skies, 6 layouts, 8 shapes and 23 titles. Your real profile stays on top while you try them, with undo.
+- 28 complete looks to put on in one press, and Surprise me.
+- A colour slider for the frame and for the effect.
+- Rooms anybody may enter show how many people are inside.
+- Shared routes and themes show what they look like before you add them.
+
+**Better**
+- A new biome, a changed profile, somebody who arrives or leaves: the others see it in about a second.
+- Friends, Feed, Rooms, Everyone and Shared by players are new pages.
+- Being in a room no longer hides the rest of the world.
+- When you make your profile, you choose right there if other people may see it.
+
+**Fixed**
+- People in a room were sometimes called player_ and a number.
+- The profile preview was cut on the right, and a profile could open too low on the page.
+
 ## [2.1.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.1.1): Blazic is calling you
 
 <sub>December 22, 2026</sub>
