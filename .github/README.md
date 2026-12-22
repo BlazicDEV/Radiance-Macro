@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<a href="https://discord.gg/Tembbwjzj"><img src="images/btn-discord.png" height="66" alt="Join the Discord"/></a>&nbsp;&nbsp;<a href="https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.0.0"><img src="images/btn-news.png" height="66" alt="What is new in 2.0"/></a>
+<a href="https://discord.gg/VDyQYjSpEk"><img src="images/btn-discord.png" height="66" alt="Join the Discord"/></a>&nbsp;&nbsp;<a href="https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.0.0"><img src="images/btn-news.png" height="66" alt="What is new in 2.0"/></a>
 
 **For Windows 10 and 11. Radiance is private: ask for access on Discord.**
 
@@ -14,7 +14,7 @@
 
 <br/>
 
-<a href="https://discord.gg/Tembbwjzj"><img src="images/discord-main.webp" width="100%" alt="Blazic's RNG Hub, the main community. Ask for access, and find downloads, guides and every update. Join the community."/></a>
+<a href="https://discord.gg/VDyQYjSpEk"><img src="images/discord-main.webp" width="100%" alt="Blazic's RNG Hub, the main community. Ask for access, and find downloads, guides and every update. Join the community."/></a>
 
 <br/>
 
@@ -29,13 +29,13 @@ Radiance runs beside [Sol's RNG](https://www.roblox.com/games/15532962292/Sols-R
 <a id="access"></a>
 <img src="images/section-access.webp" width="100%" alt="Get access"/>
 
-1. **Join [Blazic's RNG Hub](https://discord.gg/Tembbwjzj)**, the main server.
+1. **Join [Blazic's RNG Hub](https://discord.gg/VDyQYjSpEk)**, the main server.
 2. **Ask for access to Radiance.** Access is given there, person by person.
 3. **Open the app and follow the tour.** It talks, points at the real buttons, and takes a few minutes.
 
 Want to see how it is made? The second server is only about the development of the macro.
 
-<a href="https://discord.gg/mad67F4aD"><img src="images/discord-dev.webp" width="100%" alt="Radiance Development, how the macro is made: news, fixes and what comes next. Join."/></a>
+<a href="https://discord.gg/gSxnYqGeVg"><img src="images/discord-dev.webp" width="100%" alt="Radiance Development, how the macro is made: news, fixes and what comes next. Join."/></a>
 
 <br/><br/>
 
@@ -128,7 +128,7 @@ Your luck by day, by hour and by biome.
 
 <br/>
 
-Join [Blazic's RNG Hub](https://discord.gg/Tembbwjzj) and ask for access. There is no public download. If you find Radiance somewhere else, it did not come from us, so do not run it.
+Join [Blazic's RNG Hub](https://discord.gg/VDyQYjSpEk) and ask for access. There is no public download. If you find Radiance somewhere else, it did not come from us, so do not run it.
 
 </details>
 
@@ -197,7 +197,7 @@ Biome detection grew from **maxstellar's Biome Macro**. Button positions, walks,
 
 <div align="center">
 
-<a href="https://discord.gg/Tembbwjzj"><img src="images/btn-discord.png" height="66" alt="Join the Discord"/></a>
+<a href="https://discord.gg/VDyQYjSpEk"><img src="images/btn-discord.png" height="66" alt="Join the Discord"/></a>
 
 <sub>A fan project. Not affiliated with Roblox, Discord or the makers of Sol's RNG.</sub>
 
