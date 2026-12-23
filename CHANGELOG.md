@@ -2,6 +2,44 @@
 
 The newest is at the top. The app is private: [ask for access on Discord](https://discord.gg/VDyQYjSpEk).
 
+## [3.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v3.0.0): Everything, again
+
+<sub>December 23, 2026</sub>
+
+The biggest rework since 2.0. Every page is drawn again, the macro follows you to your phone, and people play together.
+
+**New**
+- Say what you want. "I want this aura", "five potions", "500 fish". Radiance shows what it will change, goes for it, and puts your settings back at the end.
+- The morning report. What came, what failed and why, with buttons that repair it for tonight. A bell at the top keeps the rest.
+- Test everything. One press tries every automation in your game. It looks, opens and walks, but never uses, buys or accepts anything. What passes says Works on this PC.
+- It went wrong. When a task fails, watch the last half minute as a film, see where Radiance clicked, and make one file to send.
+- Fishing you can watch. The bar is drawn while Radiance plays it. Play a round again, and read why a fish got away.
+- Your macro on your phone. Scan a code, then watch, pause and stop from your bed. Same Wi-Fi only, and off until you switch it on.
+- Play together. Duels with a friend, clubs with a crest and a ranking, and events that everybody fills at the same time.
+- Seasons. Points for biomes, fish, hours and auras, three challenges a week, and rewards you keep.
+- Wrapped. Your month as a tall video with music.
+- An album of 476 auras, each with a star of its own.
+- Your rules. Write a sentence, like "When a rare biome begins and I am away, call me".
+- Advent. 24 windows, one more every day, and a fir tree to light with what is behind them. Frames, effects, skies and outfits for Christmas, and the whole app is decorated until January 6. One switch takes it down and your theme is back.
+- Show it once. Press Record, walk there your way, shift lock and jumps included, and Radiance plays it back just as fast.
+- Mini Radiance. A bar over the game with your biome, its clock and the next task. It moves at 60 pictures a second or more, and shows what Radiance reads and clicks while it does it.
+- 28 new recordings: I say the right line in every call.
+- Radiance in French, everywhere. I keep my voice, with French subtitles.
+- 14 themes in the colours of the rare biomes, 15 alarm sounds, and 20 more outfits.
+
+**Better**
+- Home, Fishing, Routes, Biomes, Discord, Connection, Stats, Themes, Profile, Settings and Updates are new pages.
+- Four quality levels, from Ultra to Potato. Radiance can try your PC and choose for you.
+- Fishing reads the bar of the game about twice as fast.
+- Fishing without VIP: the walks are calculated from the VIP ones. Try them once before you leave them alone.
+- Radiance rests when you stop touching it, and draws nothing while the game covers it.
+- Repair finds what is broken. A damaged settings file goes back to its last good copy by itself.
+
+**Fixed**
+- Fishing lost sight of the catch bar once it was a quarter full, and from then on it ignored narrow zones.
+- The window of a call could stay empty.
+- A damaged settings file no longer starts Radiance from nothing.
+
 ## [2.2.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.2.0): Everybody, under one sky
 
 <sub>December 22, 2026</sub>

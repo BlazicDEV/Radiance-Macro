@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/sky-hero.webp" width="100%" align="top" alt="Radiance, the macro for Sol's RNG that calls you when something rare begins. Behind the title, a black sun with silver fire around it."/><a href="https://discord.gg/VDyQYjSpEk"><img src="images/sky-join.webp" width="50%" align="top" alt="Join the Discord"/></a><a href="https://github.com/BlazicDEV/Radiance-Macro/releases/latest"><img src="images/sky-new.webp" width="50%" align="top" alt="See what is new"/></a><img src="images/sky-people.webp" width="100%" align="top" alt="Everybody, under one sky. See everyone who uses Radiance: who is here, in which biome, and who was here last. Six profiles with moving skies, frames and names."/><img src="images/sky-studio.webp" width="100%" align="top" alt="Look like nothing else. 37 frames, 35 effects, 28 ways to write your name and 36 moving skies, every frame and effect in any colour. Twelve of the frames, moving."/><img src="images/sky-nights.webp" width="100%" align="top" alt="Sleep. It watches. At 3 am a rare biome begins and Blazic calls you. In the morning you watch the film of your night."/><img src="images/sky-friends.webp" width="100%" align="top" alt="Friends, one click away. They stand under the sky of their biome. When one gets something rare, you join their server, if they allow it."/><img src="images/sky-room.webp" width="100%" align="top" alt="One room, one goal. A place for your group: who is there, what you do together this week, and who did the most."/><a href="https://discord.gg/VDyQYjSpEk"><img src="images/sky-end.webp" width="100%" align="top" alt="Good morning. Radiance is private: ask for access on Discord. Six little characters watch the sun come up."/></a>
+<img src="images/sky-hero.webp" width="100%" align="top" alt="Radiance, the macro for Sol's RNG that calls you when something rare begins. Behind the title, a black sun with silver fire around it."/><a href="https://discord.gg/VDyQYjSpEk"><img src="images/sky-join.webp" width="50%" align="top" alt="Join the Discord"/></a><a href="https://github.com/BlazicDEV/Radiance-Macro/releases/latest"><img src="images/sky-new.webp" width="50%" align="top" alt="See what is new"/></a><img src="images/sky-people.webp" width="100%" align="top" alt="Everybody, under one sky. See everyone who uses Radiance: who is here, in which biome, and who was here last. Six profiles with moving skies, frames and names."/><img src="images/sky-studio.webp" width="100%" align="top" alt="Look like nothing else. 37 frames, 35 effects, 28 ways to write your name and 36 moving skies, every frame and effect in any colour. Twelve of the frames, moving."/><img src="images/sky-fish.webp" width="100%" align="top" alt="Watch it fish. The bar is drawn while Radiance plays it. Every round is kept: play it again, and read why a fish got away."/><img src="images/sky-goal.webp" width="100%" align="top" alt="Say what you want. An aura, five potions, 500 fish. Radiance shows what it will change, goes for it, then puts your settings back."/><img src="images/sky-phone.webp" width="100%" align="top" alt="Watch it from your bed. Scan a code, and your phone shows the biome you are in. Pause it, stop it, or look at the game. Same Wi-Fi only, and off until you switch it on."/><img src="images/sky-play.webp" width="100%" align="top" alt="Play together. Duels, clubs with a crest, and events that the whole community fills at the same time."/><img src="images/sky-month.webp" width="100%" align="top" alt="Your month, as a film. A tall video with music, made on your PC and ready for TikTok."/><img src="images/sky-nights.webp" width="100%" align="top" alt="Sleep. It watches. At 3 am a rare biome begins and Blazic calls you. In the morning you watch the film of your night."/><img src="images/sky-friends.webp" width="100%" align="top" alt="Friends, one click away. They stand under the sky of their biome. When one gets something rare, you join their server, if they allow it."/><img src="images/sky-room.webp" width="100%" align="top" alt="One room, one goal. A place for your group: who is there, what you do together this week, and who did the most."/><a href="https://discord.gg/VDyQYjSpEk"><img src="images/sky-end.webp" width="100%" align="top" alt="Good morning. Radiance is private: ask for access on Discord. Six little characters watch the sun come up."/></a>
 
 <sub>Drawn and recorded with the app itself. Names and numbers are demo data.</sub>
 
@@ -59,7 +59,7 @@ It gets you back in when Roblox drops you, stops what gets stuck, and makes a fi
 <img src="images/autopilot.webp" width="100%" alt="The Autopilot page, with a tile and a switch for each automation"/>
 
 ### Autopilot
-15 automations around your fishing: potions, crafting, merchants, quests, daily rewards. **F8** stops everything. All but Anti-AFK are still **Beta**, so try each one once while you watch.
+15 automations around your fishing: potions, crafting, merchants, quests, daily rewards. **F8** stops everything. **Test everything** tries each one in your game, and tells you what works on your PC.
 
 </td>
 <td width="50%" valign="top">
@@ -67,7 +67,7 @@ It gets you back in when Roblox drops you, stops what gets stuck, and makes a fi
 <img src="images/fishing.webp" width="100%" alt="The Fishing page, with the steps from Cast to Sell and the live counters"/>
 
 ### Fishing
-Casts, plays the bar, walks to the shop, sells and comes back. The built-in walks are for players with **VIP**. For the others, record your own route and share it.
+Casts, plays the bar, walks to the shop, sells and comes back. The walks were recorded with **VIP**. Without it they are calculated, so try them once while you watch, or record your own.
 
 </td>
 </tr>
@@ -85,7 +85,7 @@ Biomes in as many channels as you like, with the look you like. Connect your own
 <img src="images/themes.webp" width="100%" alt="The Themes page"/>
 
 ### Themes
-148 of them, moving backdrops, and a studio to build your own. Trade them, and your routes and alerts, with other players.
+162 of them, moving backdrops, and a studio to build your own. Trade them, and your routes and alerts, with other players.
 
 </td>
 </tr>
@@ -100,7 +100,7 @@ Biomes in as many channels as you like, with the look you like. Connect your own
 
 ## A tutorial you play
 
-It rings, you pick up, and then it is your turn: stop a mouse gone mad, put a webhook in the right place, sleep through a night. Ten short chapters, an arcade, and outfits to unlock.
+It rings, you pick up, and then it is your turn: stop a mouse gone mad, put a webhook in the right place, sleep through a night. Eleven short chapters, an arcade, and outfits to unlock.
 
 <img src="images/tutorial.webp" width="100%" alt="Blazic calling, the start of the call, a lesson pointing at Start, the chapters, the jumping game, Catch Mari, and the outfits"/>
 
@@ -112,12 +112,13 @@ It rings, you pick up, and then it is your turn: stop a mouse gone mad, put a we
 
 | Version | What it brought |
 | --- | --- |
-| **[2.2.0](https://github.com/BlazicDEV/Radiance-Macro/releases/latest)** | **Everybody, under one sky.** Everyone visible at once, the profile studio, Community made again |
+| **[3.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/latest)** | **Everything, again.** An Advent street, goals, your macro on your phone, fishing you can watch, duels and events, and Radiance in French |
+| **[2.2.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.2.0)** | **Everybody, under one sky.** Everyone visible at once, the profile studio, Community made again |
 | **[2.1.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.1.1)** | **Blazic is calling you.** Calls for rare biomes, the film of your night, friends and rooms |
 | **[2.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.0.0)** | **A new sky over everything.** Autopilot, moving biomes, your own Discord bot, a tutorial you play |
 | **[1.9.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.9.1)** | Same look, a fraction of the work for your PC |
 
-[All 52 versions since 1.0](https://github.com/BlazicDEV/Radiance-Macro/releases), or on [one page](../CHANGELOG.md).
+[All 53 versions since 1.0](https://github.com/BlazicDEV/Radiance-Macro/releases), or on [one page](../CHANGELOG.md).
 
 <br/>
 
@@ -142,7 +143,7 @@ Join [Blazic's RNG Hub](https://discord.gg/VDyQYjSpEk) and ask for access. There
 The file is not signed, and Windows shows this screen for apps it has not seen often. If your file came from the Discord server, choose **More info**, then **Run anyway**. You can check it first: the SHA-256 of the real file is on the [release page](https://github.com/BlazicDEV/Radiance-Macro/releases/latest).
 
 ```powershell
-Get-FileHash .\Radiance-Macro-2.2.0.exe
+Get-FileHash .\Radiance-Macro-3.0.0.exe
 ```
 
 </details>
@@ -164,6 +165,7 @@ Nobody can promise that you will not. Radiance reads the Roblox log file and you
 - **Discord messages**, to the webhooks and the bot you add yourself.
 - **An update check** on GitHub, which you can turn off.
 - **Community messages**, through public Nostr relays. Only what you publish yourself is readable there: your profile, and when you were last here if you show it. What you send a friend is encrypted for that friend: a relay can see that two people are in touch, not what they say.
+- **Your phone**, if you switch it on: it talks to your PC inside your own Wi-Fi, never through a server.
 - **A look at roblox.com**, only to know if your internet is back before it rejoins.
 
 Never share a webhook address: anyone who has it can post in your channel.
@@ -185,6 +187,15 @@ Biome alerts work quietly in the background. Fishing and Autopilot need Roblox i
 <br/>
 
 They are announced on the Discord servers and on the [releases page](https://github.com/BlazicDEV/Radiance-Macro/releases). From 2.1.1 on, an update can also be one signed file that Radiance installs itself: **Updates**, then **Install from a file**. A file that was not signed by Blazic is refused. Your settings stay on your PC when you change version.
+
+</details>
+
+<details>
+<summary><b>Is it only in English?</b></summary>
+
+<br/>
+
+No. Everything is also in French: **Settings**, or the first screen of the tutorial. Blazic speaks English, with French subtitles.
 
 </details>
 
