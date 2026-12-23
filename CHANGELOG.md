@@ -1,6 +1,6 @@
 # Every version of Radiance
 
-The newest is at the top. The app is private: [ask for access on Discord](https://discord.gg/VDyQYjSpEk).
+The newest is at the top. [Download the newest one](https://github.com/BlazicDEV/Radiance-Macro/releases/latest).
 
 ## [3.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v3.0.0): Everything, again
 

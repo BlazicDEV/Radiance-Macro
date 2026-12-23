@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/sky-hero.webp" width="100%" align="top" alt="Radiance, the macro for Sol's RNG that calls you when something rare begins. Behind the title, a black sun with silver fire around it."/><a href="https://discord.gg/VDyQYjSpEk"><img src="images/sky-join.webp" width="50%" align="top" alt="Join the Discord"/></a><a href="https://github.com/BlazicDEV/Radiance-Macro/releases/latest"><img src="images/sky-new.webp" width="50%" align="top" alt="See what is new"/></a><img src="images/sky-people.webp" width="100%" align="top" alt="Everybody, under one sky. See everyone who uses Radiance: who is here, in which biome, and who was here last. Six profiles with moving skies, frames and names."/><img src="images/sky-studio.webp" width="100%" align="top" alt="Look like nothing else. 37 frames, 35 effects, 28 ways to write your name and 36 moving skies, every frame and effect in any colour. Twelve of the frames, moving."/><img src="images/sky-fish.webp" width="100%" align="top" alt="Watch it fish. The bar is drawn while Radiance plays it. Every round is kept: play it again, and read why a fish got away."/><img src="images/sky-goal.webp" width="100%" align="top" alt="Say what you want. An aura, five potions, 500 fish. Radiance shows what it will change, goes for it, then puts your settings back."/><img src="images/sky-phone.webp" width="100%" align="top" alt="Watch it from your bed. Scan a code, and your phone shows the biome you are in. Pause it, stop it, or look at the game. Same Wi-Fi only, and off until you switch it on."/><img src="images/sky-play.webp" width="100%" align="top" alt="Play together. Duels, clubs with a crest, and events that the whole community fills at the same time."/><img src="images/sky-month.webp" width="100%" align="top" alt="Your month, as a film. A tall video with music, made on your PC and ready for TikTok."/><img src="images/sky-nights.webp" width="100%" align="top" alt="Sleep. It watches. At 3 am a rare biome begins and Blazic calls you. In the morning you watch the film of your night."/><img src="images/sky-friends.webp" width="100%" align="top" alt="Friends, one click away. They stand under the sky of their biome. When one gets something rare, you join their server, if they allow it."/><img src="images/sky-room.webp" width="100%" align="top" alt="One room, one goal. A place for your group: who is there, what you do together this week, and who did the most."/><a href="https://discord.gg/VDyQYjSpEk"><img src="images/sky-end.webp" width="100%" align="top" alt="Good morning. Radiance is private: ask for access on Discord. Six little characters watch the sun come up."/></a>
+<img src="images/sky-hero.webp" width="100%" align="top" alt="Radiance, the macro for Sol's RNG that calls you when something rare begins. Behind the title, a black sun with silver fire around it."/><a href="https://discord.gg/VDyQYjSpEk"><img src="images/sky-join.webp" width="50%" align="top" alt="Join the Discord"/></a><a href="https://github.com/BlazicDEV/Radiance-Macro/releases/latest"><img src="images/sky-new.webp" width="50%" align="top" alt="See what is new"/></a><img src="images/sky-people.webp" width="100%" align="top" alt="Everybody, under one sky. See everyone who uses Radiance: who is here, in which biome, and who was here last. Six profiles with moving skies, frames and names."/><img src="images/sky-studio.webp" width="100%" align="top" alt="Look like nothing else. 37 frames, 35 effects, 28 ways to write your name and 36 moving skies, every frame and effect in any colour. Twelve of the frames, moving."/><img src="images/sky-fish.webp" width="100%" align="top" alt="Watch it fish. The bar is drawn while Radiance plays it. Every round is kept: play it again, and read why a fish got away."/><img src="images/sky-goal.webp" width="100%" align="top" alt="Say what you want. An aura, five potions, 500 fish. Radiance shows what it will change, goes for it, then puts your settings back."/><img src="images/sky-phone.webp" width="100%" align="top" alt="Watch it from your bed. Scan a code, and your phone shows the biome you are in. Pause it, stop it, or look at the game. Same Wi-Fi only, and off until you switch it on."/><img src="images/sky-play.webp" width="100%" align="top" alt="Play together. Duels, clubs with a crest, and events that the whole community fills at the same time."/><img src="images/sky-month.webp" width="100%" align="top" alt="Your month, as a film. A tall video with music, made on your PC and ready for TikTok."/><img src="images/sky-nights.webp" width="100%" align="top" alt="Sleep. It watches. At 3 am a rare biome begins and Blazic calls you. In the morning you watch the film of your night."/><img src="images/sky-friends.webp" width="100%" align="top" alt="Friends, one click away. They stand under the sky of their biome. When one gets something rare, you join their server, if they allow it."/><img src="images/sky-room.webp" width="100%" align="top" alt="One room, one goal. A place for your group: who is there, what you do together this week, and who did the most."/><a href="https://discord.gg/VDyQYjSpEk"><img src="images/sky-end.webp" width="100%" align="top" alt="Good morning. Radiance is free: download it at the top of this page. Six little characters watch the sun come up."/></a>
 
 <sub>Drawn and recorded with the app itself. Names and numbers are demo data.</sub>
 
@@ -8,7 +8,7 @@
 
 <a href="https://github.com/BlazicDEV/Radiance-Macro/releases/latest"><img src="https://img.shields.io/github/v/release/BlazicDEV/Radiance-Macro?style=for-the-badge&label=version&color=ff9f6b&labelColor=17142a" alt="The newest version"/></a>&nbsp;<img src="https://img.shields.io/badge/windows-10_and_11-be96ff?style=for-the-badge&labelColor=17142a" alt="For Windows 10 and 11"/>
 
-[Get in](#access) &nbsp; [What it does](#does) &nbsp; [Tutorial](#tutorial) &nbsp; [Versions](#versions) &nbsp; [Questions](#questions)
+[Download](#access) &nbsp; [What it does](#does) &nbsp; [Tutorial](#tutorial) &nbsp; [Versions](#versions) &nbsp; [Questions](#questions)
 
 </div>
 
@@ -16,15 +16,17 @@
 
 <a id="access"></a>
 
-## Get in
+## Download
 
-Radiance runs beside [Sol's RNG](https://www.roblox.com/games/15532962292/Sols-RNG) on Roblox. It is private: there is no download here.
+Radiance runs beside [Sol's RNG](https://www.roblox.com/games/15532962292/Sols-RNG) on Roblox. It is free, for Windows 10 and 11.
 
-1. **Join [Blazic's RNG Hub](https://discord.gg/VDyQYjSpEk)**, the main server.
-2. **Ask for access.** It is given there, person by person.
-3. **Open the app and pick up.** It rings: the tutorial is a call.
+<a href="https://github.com/BlazicDEV/Radiance-Macro/releases/download/v3.0.0/Radiance-Macro-3.0.0.exe"><img src="images/btn-download.png" height="66" alt="Download for Windows"/></a>
 
-<a href="https://discord.gg/VDyQYjSpEk"><img src="images/discord-main.webp" width="100%" alt="Blazic's RNG Hub, the main community. Ask for access, and find guides and every update. Join the community."/></a>
+1. **[Download Radiance-Macro-3.0.0.exe](https://github.com/BlazicDEV/Radiance-Macro/releases/download/v3.0.0/Radiance-Macro-3.0.0.exe)** and put it in a folder you like. There is nothing to install.
+2. **Open it.** Windows may warn you: choose **More info**, then **Run anyway**. [Why?](#questions)
+3. **Pick up.** It rings: the tutorial is a call.
+
+<a href="https://discord.gg/VDyQYjSpEk"><img src="images/discord-main.webp" width="100%" alt="Blazic's RNG Hub, the main community. Guides, help, friends to play with, and every update. Join the community."/></a>
 
 Curious how it is made? [Radiance Development](https://discord.gg/gSxnYqGeVg) is only about that.
 
@@ -131,7 +133,7 @@ It rings, you pick up, and then it is your turn: stop a mouse gone mad, put a we
 
 <br/>
 
-Join [Blazic's RNG Hub](https://discord.gg/VDyQYjSpEk) and ask for access. There is no public download. If you find Radiance somewhere else, it did not come from us, so do not run it.
+Download it from the [release page](https://github.com/BlazicDEV/Radiance-Macro/releases/latest) of this repository. If you find Radiance somewhere else, it did not come from us, so do not run it.
 
 </details>
 
@@ -140,7 +142,7 @@ Join [Blazic's RNG Hub](https://discord.gg/VDyQYjSpEk) and ask for access. There
 
 <br/>
 
-The file is not signed, and Windows shows this screen for apps it has not seen often. If your file came from the Discord server, choose **More info**, then **Run anyway**. You can check it first: the SHA-256 of the real file is on the [release page](https://github.com/BlazicDEV/Radiance-Macro/releases/latest).
+The file is not signed, and Windows shows this screen for apps it has not seen often. If your file came from this page, choose **More info**, then **Run anyway**. You can check it first: the SHA-256 of the real file is on the [release page](https://github.com/BlazicDEV/Radiance-Macro/releases/latest).
 
 ```powershell
 Get-FileHash .\Radiance-Macro-3.0.0.exe
