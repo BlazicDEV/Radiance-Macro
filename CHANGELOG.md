@@ -2,6 +2,21 @@
 
 The newest is at the top. [Download the newest one](https://github.com/BlazicDEV/Radiance-Macro/releases/latest).
 
+## [3.0.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v3.0.1): Every Windows can read
+
+<sub>December 23, 2026</sub>
+
+On a Windows without English, Radiance could not read the game and only said "AssertionError". Now it reads with the language your PC has.
+
+**Fixed**
+- Quick setup, the Autopilot and Test everything stopped with "AssertionError" when Windows had no English installed.
+
+**Better**
+- Radiance reads the game with English if your PC has it, and with French, German, Spanish or another language if not.
+
+**New**
+- When Windows can read none of them, Repair adds the English reader for you. Windows asks for your permission first.
+
 ## [3.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v3.0.0): Everything, again
 
 <sub>December 23, 2026</sub>

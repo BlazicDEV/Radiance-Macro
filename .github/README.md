@@ -20,9 +20,9 @@
 
 Radiance runs beside [Sol's RNG](https://www.roblox.com/games/15532962292/Sols-RNG) on Roblox. It is free, for Windows 10 and 11.
 
-<a href="https://github.com/BlazicDEV/Radiance-Macro/releases/download/v3.0.0/Radiance-Macro-3.0.0.exe"><img src="images/btn-download.png" height="66" alt="Download for Windows"/></a>
+<a href="https://github.com/BlazicDEV/Radiance-Macro/releases/download/v3.0.1/Radiance-Macro-3.0.1.exe"><img src="images/btn-download.png" height="66" alt="Download for Windows"/></a>
 
-1. **[Download Radiance-Macro-3.0.0.exe](https://github.com/BlazicDEV/Radiance-Macro/releases/download/v3.0.0/Radiance-Macro-3.0.0.exe)** and put it in a folder you like. There is nothing to install.
+1. **[Download Radiance-Macro-3.0.1.exe](https://github.com/BlazicDEV/Radiance-Macro/releases/download/v3.0.1/Radiance-Macro-3.0.1.exe)** and put it in a folder you like. There is nothing to install.
 2. **Open it.** Windows may warn you: choose **More info**, then **Run anyway**. [Why?](#questions)
 3. **Pick up.** It rings: the tutorial is a call.
 
@@ -114,13 +114,14 @@ It rings, you pick up, and then it is your turn: stop a mouse gone mad, put a we
 
 | Version | What it brought |
 | --- | --- |
-| **[3.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/latest)** | **Everything, again.** An Advent street, goals, your macro on your phone, fishing you can watch, duels and events, and Radiance in French |
+| **[3.0.1](https://github.com/BlazicDEV/Radiance-Macro/releases/latest)** | **Every Windows can read.** Fixes "AssertionError" on a Windows without English |
+| **[3.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v3.0.0)** | **Everything, again.** An Advent street, goals, your macro on your phone, fishing you can watch, duels and events, and Radiance in French |
 | **[2.2.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.2.0)** | **Everybody, under one sky.** Everyone visible at once, the profile studio, Community made again |
 | **[2.1.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.1.1)** | **Blazic is calling you.** Calls for rare biomes, the film of your night, friends and rooms |
 | **[2.0.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v2.0.0)** | **A new sky over everything.** Autopilot, moving biomes, your own Discord bot, a tutorial you play |
 | **[1.9.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v1.9.1)** | Same look, a fraction of the work for your PC |
 
-[All 53 versions since 1.0](https://github.com/BlazicDEV/Radiance-Macro/releases), or on [one page](../CHANGELOG.md).
+[All 54 versions since 1.0](https://github.com/BlazicDEV/Radiance-Macro/releases), or on [one page](../CHANGELOG.md).
 
 <br/>
 
@@ -145,7 +146,7 @@ Download it from the [release page](https://github.com/BlazicDEV/Radiance-Macro/
 The file is not signed, and Windows shows this screen for apps it has not seen often. If your file came from this page, choose **More info**, then **Run anyway**. You can check it first: the SHA-256 of the real file is on the [release page](https://github.com/BlazicDEV/Radiance-Macro/releases/latest).
 
 ```powershell
-Get-FileHash .\Radiance-Macro-3.0.0.exe
+Get-FileHash .\Radiance-Macro-3.0.1.exe
 ```
 
 </details>
