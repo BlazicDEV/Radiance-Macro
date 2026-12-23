@@ -2,6 +2,28 @@
 
 The newest is at the top. [Download the newest one](https://github.com/BlazicDEV/Radiance-Macro/releases/latest).
 
+## [3.0.2](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v3.0.2): Radiance for Android
+
+<sub>December 23, 2026</sub>
+
+Scan a code, and the app is on your phone, already linked to your account. And four places are now walked the way Blazic walks them.
+
+**New**
+- Radiance for Android: your biome, Pause, Stop and a picture of the game on your phone, over the living sky of the biome you are in. Scan the code in Alerts, then Phone: the app downloads and opens already linked to your account.
+- The Android app rings when a rare biome begins, even when your phone is locked. It works on your own Wi-Fi, and nothing goes through the internet.
+- Official walks for the Quest Board, Memory Match, the Daily shop and the Grail, recorded in the game. If one misses twice, Radiance takes the older walk.
+- The official walks adapt to your camera sensitivity and to your speed. A walk with shift lock needs Shift Lock Switch on in the settings of Roblox.
+- Your own recordings of the three fishing walks are used while fishing.
+
+**Better**
+- The Phone page in Alerts starts with your code. ntfy and Telegram are folded under it.
+
+**Fixed**
+- Some pages did not refresh when you opened them from the menu, and the phone card could be missing.
+- Changing the language on the Phone page or in Settings could empty the page.
+- Advent, in French: the button at the bottom of the windows you just opened did nothing.
+- On some pages the banner at the top kept growing and shrinking when you scrolled to the end.
+
 ## [3.0.1](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v3.0.1): Every Windows can read
 
 <sub>December 23, 2026</sub>
