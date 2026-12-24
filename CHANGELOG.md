@@ -2,6 +2,60 @@
 
 The newest is at the top. [Download the newest one](https://github.com/BlazicDEV/Radiance-Macro/releases/latest).
 
+## [3.6.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v3.6.0): The big winter
+
+<sub>December 24, 2026</sub>
+
+Radiance has its own 3D engine now. Home, the Advent town, the presents, the season, the events of the world and the installers all stand on it.
+
+**New**
+- Home is alive: your biome is a floating island in 3D, a different one for each of the 23 biomes, and you stand on it with your own hat. Turn it with the mouse. When the biome changes, you jump to the next one.
+- Your biome collection is a shelf of islands, and your friends stand on the island they are in.
+- Events for the whole world: when Blazic starts one, every Radiance opens the same stage at the same moment. Fill a bar together, race each other, or enjoy double points.
+- Advent, made again: a new town at night, and 24 presents. Shake them three times. What comes out is really there: turn it around with the mouse.
+- The season pass, made again: ten new rewards, one on every step, boxes to open, and a clock that shows when the season ends.
+- The season and Advent start again for everybody, and what they had given is taken back. A letter in six pictures explains it.
+- While Radiance opens, a bar shows what is really being prepared. Then everything is ready at once.
+- Every version can bring its own installer: a rocket, a cake, a frozen crystal, a little train. Ten of them for now.
+- Announcements arrive in four ways: the whole screen, a quick note, pinned on top, or a letter.
+
+**Better**
+- Gifts from Blazic come in a chest that you shake open.
+- Every countdown moves by the second: the season, the events, the challenges of the week.
+
+**Fixed**
+- Pressing Try several times on an automation, on the PC or on the phone, no longer runs it once per press.
+- Special quotation marks in a name could break a Windows notification.
+
+## [3.5.0](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v3.6.0): Wherever you are
+
+<sub>December 24, 2026, came out together with 3.6.0</sub>
+
+Your macro follows you out of the house. Auras only count when you really roll them. The season and Advent start over, and your profile card comes alive.
+
+**New**
+- Your phone reaches Radiance from anywhere: at school, on the bus, on mobile data. Everything goes through a sealed line that only your phone and your PC can read. You can switch it off in Alerts, then Phone.
+- A new Android app. The biome lives in a glass globe, and the ring around it is your last hour. Touch the globe to watch the game live, as a real video in 1080p made by your graphics card.
+- From the phone: start and stop the macro, the Autopilot and fishing, run one task now, read the journal of the night, open your Advent windows.
+- The season starts again from zero for everybody. A day gives 3,000 points at most, and a score nobody could reach is not shown in the ranking.
+- Advent starts again too. Every window opens on its own little film, 24 of them, and people walk through your street.
+- Christmas music in the Advent street: ten instrumental pieces by Kevin MacLeod, with a volume and a switch.
+- Your profile card is a real object now: it has a thickness, it spins when you throw it, and its foil answers to the light. See it as big as your screen.
+- Letters from Blazic open like letters, and wait in the bell. An important one closes when you have read it.
+- If something is seriously broken, Blazic can lock the macro for everybody or for some versions. You see why, and one press installs the repair.
+- Gifts: 12 badges and special themes, frames, skies and outfits that only Blazic can give.
+- Connection, then Detection: what Radiance decided about your auras, and why.
+
+**Better**
+- Profile, Edit: your card stands next to the drawers and changes with every press.
+- Profile, Badges: a lit cabinet with the ones on your profile, the three you nearly have, and one shelf for each rarity.
+- Profile, People: one field finds anybody. Type a name, or paste any code.
+- Profile, Account: who sees you, your accounts, your phone and your profile file, each in its place.
+- Check for updates says what a version is: a fix, a new version, or a new version with fixes.
+
+**Fixed**
+- Radiance confused putting an aura on with rolling it. An aura now counts only when the game writes its name and its rarity on your screen. If Radiance is not sure, it asks you.
+
 ## [3.0.2](https://github.com/BlazicDEV/Radiance-Macro/releases/tag/v3.0.2): Radiance for Android
 
 <sub>December 23, 2026</sub>
